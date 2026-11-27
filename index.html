@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boncuk Boyama – Gizlilik Politikası</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sakin, açık, ebeveyne güven veren resmi belge
+   IDEA: uygulamanın krem kâğıt sayfası, tek sütun
+   PICTURE: başta "toplanmayan veriler" özeti, büyük ve net
+   COLOUR and TYPE: krem zemin, mürekkep metin, güneş sarısı vurgu; Quicksand başlık, Nunito gövde
+   LAYOUT: tek sütun, 720px, bölüm bağlantıları üstte */
+:root{color-scheme:light dark;--bg:light-dark(#fffdf7,#16181d);--panel:light-dark(#ffffff,#1f232a);--ink:light-dark(#121c2c,#eef1f6);--soft:light-dark(#4a5568,#b4bccb);--line:light-dark(#efe6d2,#2e3440);--sun:#ffd13b;--brown:light-dark(#745b00,#f1cf62);--teal:light-dark(#00668a,#7bd0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 64px}
+h1,h2{font-family:Quicksand,Nunito,sans-serif;font-weight:700;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,46px);margin:.2em 0 .3em}
+h2{font-size:22px;margin:2.2em 0 .5em;color:var(--brown)}
+.meta{color:var(--soft);font-size:15px;margin:0}
+.lead{font-size:19px}
+.summary{background:var(--panel);border:2px solid var(--line);border-radius:28px;padding:22px 24px;margin:28px 0;box-shadow:0 10px 24px rgba(45,55,72,.08)}
+.summary h2{margin-top:0;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-top:12px}
+.chip{display:flex;gap:10px;align-items:center;background:light-dark(#f0f3ff,#262b34);border-radius:16px;padding:10px 14px;font-weight:800;font-size:15px}
+.chip b{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--sun);color:#574400;font-size:15px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.toc a{display:inline-block;padding:8px 14px;border-radius:99px;background:light-dark(#fff3c4,#2c2a1e);color:var(--brown);font-weight:800;font-size:14px;text-decoration:none}
+.toc a:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+ul{padding-left:1.2em}li{margin:.3em 0}
+a{color:var(--teal)}
+.note{border-left:4px solid var(--sun);padding:4px 0 4px 14px;color:var(--soft)}
+footer{margin-top:48px;padding-top:18px;border-top:2px solid var(--line);color:var(--soft);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+  <p class="meta">Son güncelleme: 27 Kasım 2026</p>
+  <h1>Boncuk Boyama Gizlilik Politikası</h1>
+  <p class="lead">Boncuk Boyama, 5-10 yaş arası çocuklar için hazırlanmış bir boyama uygulamasıdır. Uygulama çocuğunuz hakkında hiçbir kişisel veri toplamaz, hesap açtırmaz ve reklam göstermez.</p>
+
+  <section class="summary" aria-labelledby="ozet">
+    <h2 id="ozet">Kısaca</h2>
+    <div class="grid">
+      <div class="chip"><b>✓</b>Kişisel veri toplanmaz</div>
+      <div class="chip"><b>✓</b>Hesap ya da giriş yok</div>
+      <div class="chip"><b>✓</b>Reklam yok</div>
+      <div class="chip"><b>✓</b>Analitik ve takip yok</div>
+      <div class="chip"><b>✓</b>Boyamalar yalnızca cihazda</div>
+      <div class="chip"><b>✓</b>Satın alma ebeveyn onaylı</div>
+    </div>
+    <ul class="toc">
+      <li><a href="#veriler">Veriler</a></li>
+      <li><a href="#cihaz">Cihazda saklananlar</a></li>
+      <li><a href="#izinler">İzinler</a></li>
+      <li><a href="#abonelik">Abonelik</a></li>
+      <li><a href="#ebeveyn">Ebeveyn kapısı</a></li>
+      <li><a href="#haklar">Haklarınız</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+    </ul>
+  </section>
+
+  <h2 id="veriler">Hangi verileri topluyoruz?</h2>
+  <p>Hiçbirini. Uygulama adınızı, e-posta adresinizi, konumunuzu, fotoğraflarınızı, cihaz kimliğinizi ya da çocuğunuzun boyamalarını bize veya başka bir şirkete göndermez. Uygulamanın içinde üçüncü taraf analitik, reklam ya da takip aracı bulunmaz.</p>
+
+  <h2 id="cihaz">Cihazda saklananlar</h2>
+  <p>Uygulamanın çalışması için aşağıdaki bilgiler yalnızca sizin cihazınızda, uygulamanın kendi alanında tutulur:</p>
+  <ul>
+    <li>Çocuğunuzun boyamaları ve yarım kalan resimleri (Koleksiyonum)</li>
+    <li>Kazanılan yıldızlar, rozetler ve favori resimler</li>
+    <li>Ses düzeyi, günlük süre sınırı, göz molası gibi ebeveyn ayarları</li>
+  </ul>
+  <p>Bu bilgiler hiçbir sunucuya yüklenmez. Uygulamayı sildiğinizde hepsi cihazdan silinir.</p>
+
+  <h2 id="izinler">Kullanılan izinler</h2>
+  <ul>
+    <li><strong>Fotoğraflara ekleme:</strong> Yalnızca bir ebeveyn "Fotoğraflara Kaydet" düğmesine bastığında ya da otomatik kaydetme ayarını açtığında istenir. Uygulama fotoğraflarınızı okumaz; yalnızca bitmiş boyamayı galeriye ekler.</li>
+    <li>Kamera, mikrofon, konum ve kişiler izinleri kullanılmaz.</li>
+  </ul>
+
+  <h2 id="abonelik">Abonelik ve ödemeler</h2>
+  <p>Uygulamanın ilk iki boyaması ücretsizdir; diğer resimler aylık veya yıllık abonelikle açılır. Ödemeler tamamen Apple App Store veya Google Play üzerinden yapılır. Kart bilgileriniz bize ulaşmaz. Aboneliğin geçerli olup olmadığını kontrol etmek için uygulama yalnızca mağazanın kendi sistemiyle iletişim kurar.</p>
+  <p class="note">Abonelik yönetimi için mağaza dışında bir hizmet kullanırsak, bu hizmet kişisel veri toplamayacak şekilde ayarlanacak ve bu sayfada belirtilecektir.</p>
+
+  <h2 id="ebeveyn">Ebeveyn kapısı</h2>
+  <p>Satın alma, ayarlar, galeriye kaydetme ve koleksiyondan silme gibi işlemler bir ebeveyn kapısının arkasındadır. Devam etmek için bir yetişkinin yazıyla sorulan çarpma sorusunu yanıtlaması gerekir. Uygulamada dış internet sitelerine bağlantı yoktur.</p>
+
+  <h2 id="haklar">Çocukların gizliliği ve haklarınız</h2>
+  <p>Boncuk Boyama; 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), ABD Çocukların Çevrimiçi Gizliliğini Koruma Yasası (COPPA) ve Avrupa Genel Veri Koruma Tüzüğü (GDPR) ilkelerine uygun olarak, en baştan veri toplamayacak şekilde tasarlanmıştır. Bizde sizinle ilgili kayıtlı bir veri olmadığı için silinecek ya da aktarılacak bir bilgi de yoktur. Cihazdaki boyamaları uygulamanın Koleksiyonum ekranından ya da uygulamayı silerek kaldırabilirsiniz.</p>
+
+  <h2 id="degisiklik">Değişiklikler</h2>
+  <p>Bu politikada bir değişiklik olursa güncel sürüm bu sayfada yayımlanır ve üstteki tarih güncellenir. Veri toplama yönünde bir değişiklik yapılırsa, uygulama güncellemesinden önce bu sayfada açıkça duyurulur.</p>
+
+  <h2 id="iletisim">İletişim</h2>
+  <p>Gizlilikle ilgili her türlü sorunuz için uygulamanın App Store ve Google Play sayfalarında yer alan geliştirici e-posta adresinden bize ulaşabilirsiniz.</p>
+
+  <footer>Boncuk Boyama · Çocuklar ve aileler için güvenli, reklamsız boyama</footer>
+</main>
+</body>
+</html>
